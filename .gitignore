@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Large model files (too big for GitHub)
+models/distilbert_phishing/
+
+# Raw training data
+data/raw/
+
+# Local settings
+.claude/
+
+# Misc
+*.docx
+*.log
+.DS_Store
