@@ -1,4 +1,3 @@
-
 """
 PhishGuard AI — Streamlit Web Application
 Launch with: streamlit run app.py
@@ -393,10 +392,10 @@ def page_email_analyzer():
                 st.markdown("<div class='section-title'>Social Engineering Signals</div>",
                             unsafe_allow_html=True)
                 signal_defs = [
-                    ( "Urgency",        'urgency_score',   "#e74c3c"),
-                    ("Authority",      'authority_score', "#9b59b6"),
-                    ("Fear",           'fear_score',      "#e67e22"),
-                    ("Action Request", 'action_score',    "#f39c12"),
+                    ("⚡", "Urgency",        'urgency_score',   "#e74c3c"),
+                    ("👤", "Authority",      'authority_score', "#9b59b6"),
+                    ("😨", "Fear",           'fear_score',      "#e67e22"),
+                    ("👉", "Action Request", 'action_score',    "#f39c12"),
                 ]
                 for icon, name, key, color in signal_defs:
                     score   = signals[key]
