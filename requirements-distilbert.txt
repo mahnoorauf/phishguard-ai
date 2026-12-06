@@ -1,0 +1,5 @@
+# Extra dependencies for fine-tuning DistilBERT (python train.py without --skip-distilbert)
+-r requirements.txt
+torch>=2.0.0
+transformers>=4.30.0
+tqdm>=4.65.0
